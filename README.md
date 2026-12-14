@@ -57,10 +57,11 @@ Continuous computer vision inference wastes compute when nothing is in the works
 smart-desk-object-detector/
 ├── firmware/
 │   └── main_esp32_ir_oled/
-│       └── main_esp32_ir_oled.ino   # Main ESP32 IR sensor + OLED serial display code
+│       └── main_esp32_ir_oled.ino
 ├── python/
-│   └── ir_gated_desk_detector.py    # Serial listener + ESP32-CAM YOLOv8 inference script
+│   └── ir_gated_desk_detector.py
 ├── models/
-│   └── best.pt                      # Custom-trained YOLOv8 weights (or linked via Releases)
-├── .gitignore
+│   └── best.pt
+├── notebooks/
+│   └── train_yolov8_desk.ipynb
 └── README.md
