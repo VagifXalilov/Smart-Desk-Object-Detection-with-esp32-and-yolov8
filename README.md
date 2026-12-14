@@ -18,7 +18,7 @@ Continuous computer vision inference wastes compute when nothing is in the works
 
 ### 1. Data Collection & Annotation
 - **Custom Dataset:** Collected over **440 original photos** of common desk items across varying angles, distances, and lighting conditions.
-- **Labeling & Augmentation:** Annotated **6 object classes** (`[Class 1, Class 2, Class 3, Class 4, Class 5, Class 6]`) and applied preprocessing and data augmentations in **Roboflow**, expanding the dataset to **600 images** to improve generalization.
+- **Labeling & Augmentation:** Annotated **6 object classes** (`[Cup, Watch, Phone, Notebook, Wallet, Mouse]`) and applied preprocessing and data augmentations in **Roboflow**, expanding the dataset to **600 images** to improve generalization.
 
 ### 2. Model Training (YOLOv8)
 - **Architecture:** Trained a custom **Ultralytics YOLOv8** object detection model (`best.pt`) in **Google Colab** using GPU acceleration.
