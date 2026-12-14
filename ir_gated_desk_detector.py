@@ -4,13 +4,13 @@ import serial
 from ultralytics import YOLO
 
 # ================= CONFIGURATION =================
-CAM_STREAM_URL = "http://192.168.1.151:81/stream"  
+CAM_STREAM_URL = ":81/stream"  
 MODEL_PATH = "best.pt"                           # Path to your custom trained YOLOv8 weights
 
 SERIAL_PORT = "COM5"                             # Windows: "COM3", Linux/macOS: "/dev/ttyUSB0"
 BAUD_RATE = 9600                                 # Must match your main ESP32 Serial.begin(...)
 
-CONF_THRESHOLD = 0.3                            # Minimum confidence score to accept a class
+CONF_THRESHOLD = 0.4                            # Minimum confidence score to accept a class
 SEND_COOLDOWN_SEC = 1.0                          # Minimum seconds between repeating the same label
 RECONNECT_DELAY_SEC = 2.0                        # Delay before retrying stream or serial connection
 # =================================================
