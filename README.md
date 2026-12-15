@@ -48,7 +48,7 @@ Continuous computer vision inference wastes compute when nothing is in the works
 | **Sensors & Display** | IR Obstacle Avoidance Sensor (`GPIO 23`), `0.96"` I2C OLED Display (`0x3C`) |
 | **AI & Vision** | Python, Ultralytics YOLOv8, OpenCV, Roboflow, Google Colab |
 | **Firmware & Comms** | Arduino IDE (C++), Adafruit GFX & SSD1306 Libraries, `pyserial`, Wi-Fi MJPEG |
-
+| **Hardware Setup**| Tripod mount for ESP32-CAM (fixed camera angle) |
 ---
 
 ## Repository Structure
