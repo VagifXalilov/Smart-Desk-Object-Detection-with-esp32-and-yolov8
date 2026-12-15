@@ -1,5 +1,5 @@
 
-https://github.com/VagifXalilov/Smart-Desk-Object-Detection-with-esp32-and-yolov8/releases/download/v1.0.0/Object.Detection.Demo.mp4
+
 
 # Smart Desk Object Detection System (ESP32 + ESP32-CAM + YOLOv8)
 
