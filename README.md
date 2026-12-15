@@ -1,4 +1,6 @@
 
+https://github.com/VagifXalilov/Smart-Desk-Object-Detection-with-esp32-and-yolov8/releases/download/v1.0.0/Object.Detection.Demo.mp4
+
 # Smart Desk Object Detection System (ESP32 + ESP32-CAM + YOLOv8)
 
 An end-to-end Edge AI and embedded computer vision prototype that detects desk objects in real time using an infrared (IR) sensor trigger, an ESP32-CAM Wi-Fi video stream, a custom-trained YOLOv8 model, and a `0.96"` OLED status display.
