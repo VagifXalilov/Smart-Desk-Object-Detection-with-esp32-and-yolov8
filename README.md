@@ -38,6 +38,17 @@ Continuous computer vision inference wastes compute when nothing is in the works
   - Connects to the main ESP32 via `pyserial` (`9600` baud) and opens the ESP32-CAM stream via OpenCV (`cv2.VideoCapture`).
   - Gates YOLOv8 inference on `IR:1` events, displays live bounding boxes on screen, and sends the top detected class label back to the OLED.
 
+## Evaluation & Metrics
+
+### 1. YOLOv8 Training Metrics
+| Metric | Value | Notes |
+| :--- | :---: | :--- |
+| **Precision** | `0.945` | Validation set (`best.pt`) |
+| **Recall** | ` 0.902` | Validation set (`best.pt`) |
+| **mAP@50** | `0.921` | IoU threshold 0.50 |
+| **mAP@50-95** | `0.646` | Across IoU 0.50–0.95 |
+
+
 ---
 
 ## Hardware & Software Stack
